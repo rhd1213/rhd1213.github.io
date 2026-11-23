@@ -22,5 +22,6 @@ Welcome and let us enjoy state-of-the-art composites research. <br>
 | Awards           | [Awards](./Awards.html)                                                                                                                                                 | Latest update          |
 | Location         | <a href="https://goo.gl/maps/YQLxnQRgC48nPyLk6" target="blank">ERICA Eng. Bld. V</a>                                                                                    | Ansan, S. Korea        |
 | SNS              | <a href="https://www.instagram.com/r_lab_official/" target="blank">Instagram</a>                                                                                    | Visit and DM me        |
+| Venture          | <a href="https://rcomptech.github.io/" target="blank">R Comp Tech</a>                                                                                    | R Composites Technology        |
 
 <br><br>
