@@ -39,11 +39,9 @@ In-depth investigation via Dropbox download:  <br>
 <br> <br>
 
 ### **Do you need a tutorial for smart composites?**
-Interactive step-by-step analysis app (login required):
-
-<div markdown="0" style="margin:12px 0 0;max-width:100%;">
-<a href="https://rhd1213.github.io/EVCC-V1-261220.html" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;max-width:100%;box-sizing:border-box;padding:12px 16px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;color:#1f2328;text-decoration:none;"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230b2a33'/%3E%3Crect x='17' y='8' width='8' height='20' fill='%237a6243'/%3E%3Crect x='25' y='8' width='3' height='20' fill='%2322292c'/%3E%3Cpath d='M4 14h8' stroke='%23eef4f4' stroke-width='2.4'/%3E%3Cpath d='M15 14l-4-3v6z' fill='%23eef4f4'/%3E%3Cpath d='M15 22H7' stroke='%231f8a9c' stroke-width='2.4'/%3E%3Cpath d='M4 22l4-3v6z' fill='%231f8a9c'/%3E%3Ccircle cx='21' cy='18' r='2.4' fill='%23f26419'/%3E%3C/svg%3E" alt="" width="40" height="40" style="flex:none;width:40px;height:40px;margin:0;border:0;box-shadow:none;"><span style="display:block;line-height:1.4;"><strong style="display:block;">EVCC EMI Shielding Tutorial</strong><span style="display:block;font-size:0.85em;color:#59636e;">6-step analysis: material model → HFSS → post-processing</span></span></a>
-</div>
+Interactive step-by-step analysis via web app:  <br>
+- <a href="https://rhd1213.github.io/EVCC-V1-261220.html" target="blank">EMI Shielding</a> [Confidential] Material analysis → Geometrical optimization → HFSS → Post-processing <br>
+- <a href="https://rhd1213.github.io/HVDC%EC%BC%80%EC%9D%B4%EB%B8%94-%EC%A0%84%EA%B3%84%EC%88%98%EB%AA%85-RLab-V1-261218.html" target="blank">HVDC SHM and PHM</a> [Open to Public] Electric field → Thermal profile → Lifetime consumption → Long-term damage
 
 <br> <br> <br>
 
