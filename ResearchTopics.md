@@ -40,8 +40,8 @@ In-depth investigation via Dropbox download:  <br>
 
 ### **Do you need a tutorial for smart composites?**
 Interactive step-by-step analysis via web app:  <br>
-- <a href="https://rhd1213.github.io/EVCC-V1-261220.html" target="blank">EMI Shielding</a> [Confidential] Material analysis → Geometrical optimization → HFSS → Post-processing <br>
-- <a href="https://rhd1213.github.io/HVDC%EC%BC%80%EC%9D%B4%EB%B8%94-%EC%A0%84%EA%B3%84%EC%88%98%EB%AA%85-RLab-V1-261218.html" target="blank">HVDC SHM and PHM</a> [Open to Public] Electric field → Thermal profile → Lifetime consumption → Long-term damage
+- <a href="https://rhd1213.github.io/EVCC-V1-261220.html" target="blank">EMI Shielding</a> (Confidential) <br> Material analysis → Geometrical optimization → HFSS → Post-processing <br>
+- <a href="https://rhd1213.github.io/HVDC%EC%BC%80%EC%9D%B4%EB%B8%94-%EC%A0%84%EA%B3%84%EC%88%98%EB%AA%85-RLab-V1-261218.html" target="blank">HVDC SHM and PHM</a> (Open to Public) <br> Electric field → Thermal profile → Damage → Lifetime prediction
 
 <br> <br> <br>
 
