@@ -9,24 +9,12 @@
     <meta name="theme-color" content="#157878">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <style>
-      .site-logo{display:inline-block;margin:0 0 .4rem;line-height:0}
-      .site-logo img{height:72px;width:auto;
-        filter:drop-shadow(0 0 0.6px rgba(255,255,255,.9)) drop-shadow(0 0 2px rgba(255,255,255,.6)) drop-shadow(0 0 5px rgba(255,255,255,.35));
-        transition:filter .2s}
-      .site-logo:hover img{filter:drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 0 3px rgba(255,255,255,.7)) drop-shadow(0 0 8px rgba(255,255,255,.45))}
-      @media (max-width:42em){.site-logo img{height:52px}}
-    </style>
   </head>
   <body>
     <a id="skip-to-content" href="#content">Skip to the content.</a>
 
     <header class="page-header" role="banner">
-      <h1 class="project-name" style="margin:0">
-        <a class="site-logo" href="{{ '/' | relative_url }}" aria-label="R Lab home">
-          <img src="{{ '/assets/images/rlab-logo.png' | relative_url }}" alt="R Lab">
-        </a>
-      </h1>
+      {% include rlab-logo.html %}
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
     </header>
 
